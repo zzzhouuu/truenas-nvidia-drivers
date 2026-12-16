@@ -5,7 +5,7 @@ A build framework for TrueNAS SCALE.
 ## Usage
 
 ```bash
-wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.0/nvidia.raw
+wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.1/nvidia.raw
 
 systemd-sysext unmerge
 zfs set readonly=off "$(zfs list -H -o name /usr)"
@@ -26,33 +26,25 @@ The build artifacts have been uploaded to the Cloudflare R2 storage. Public acce
 example:
 
 ```shell
-# 25.10.8
-wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/25.10.8/nvidia.raw
-
 # 25.10.9
 wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/25.10.9/nvidia.raw
 
-# 27.0.0
-wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.0/nvidia.raw
+# 27.0.1
+wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.1/nvidia.raw
 ```
 
 ### tree structure of the artifacts
 
 ```shell
 .
-├── 25.10.8
-│   ├── TrueNAS-SCALE-25.10.8.update
-│   ├── TrueNAS-SCALE-25.10.8.update.sha256
-│   ├── nvidia.raw
-│   └── nvidia.raw.sha256
 ├── 25.10.9
 │   ├── TrueNAS-SCALE-25.10.9.update
 │   ├── TrueNAS-SCALE-25.10.9.update.sha256
 │   ├── nvidia.raw
 │   └── nvidia.raw.sha256
-├── 27.0.0
-│   ├── TrueNAS-SCALE-27.0.0.update
-│   ├── TrueNAS-SCALE-27.0.0.update.sha256
+├── 27.0.1
+│   ├── TrueNAS-SCALE-27.0.1.update
+│   ├── TrueNAS-SCALE-27.0.1.update.sha256
 │   ├── nvidia.raw
 │   └── nvidia.raw.sha256
 ```
