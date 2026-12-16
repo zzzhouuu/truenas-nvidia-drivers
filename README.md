@@ -26,11 +26,11 @@ The build artifacts have been uploaded to the Cloudflare R2 storage. Public acce
 example:
 
 ```shell
-# 25.10.7
-wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/25.10.7/nvidia.raw
-
 # 25.10.8
 wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/25.10.8/nvidia.raw
+
+# 25.10.9
+wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/25.10.9/nvidia.raw
 
 # 27.0.0
 wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.0/nvidia.raw
@@ -40,14 +40,14 @@ wget -O /tmp/nvidia.raw https://truenas-drivers.zhouyou.info/27.0.0/nvidia.raw
 
 ```shell
 .
-├── 25.10.7
-│   ├── TrueNAS-SCALE-25.10.7.update
-│   ├── TrueNAS-SCALE-25.10.7.update.sha256
-│   ├── nvidia.raw
-│   └── nvidia.raw.sha256
 ├── 25.10.8
 │   ├── TrueNAS-SCALE-25.10.8.update
 │   ├── TrueNAS-SCALE-25.10.8.update.sha256
+│   ├── nvidia.raw
+│   └── nvidia.raw.sha256
+├── 25.10.9
+│   ├── TrueNAS-SCALE-25.10.9.update
+│   ├── TrueNAS-SCALE-25.10.9.update.sha256
 │   ├── nvidia.raw
 │   └── nvidia.raw.sha256
 ├── 27.0.0
